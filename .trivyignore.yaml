@@ -11,3 +11,8 @@ misconfigurations:
       - tflint/Dockerfile
       - utils/Dockerfile
     statement: These are CLI/tool containers, not long-running services; Docker HEALTHCHECK is not meaningful for their runtime model.
+  - id: AVD-DS-0002
+    # DS-0002 (HIGH): Image user should not be 'root'
+    paths:
+      - terra-runner/Dockerfile
+    statement: Codebuild runs the container as root, so this misconfiguration is not applicable in this context.

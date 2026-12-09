@@ -104,15 +104,6 @@ Besides `terraform`, `terragrunt`, and the AWS CLI themselves, the image install
 - `unzip` — extracts the terraform and AWS CLI release `.zip` archives during the
   image build; terragrunt ships as a plain binary and doesn't need it.
 
-## Non-root user
-
-The image runs as the `terra-runner` user and group (`1001:1001`), matching the
-convention of the other containers in this repo. Non-root job containers can
-occasionally hit permission errors against
-`$GITHUB_WORKSPACE` depending on the runner; if that happens, add
-`options: --user 0:0` to the consuming workflow's `container:` block, or switch this
-image to run as root.
-
 ## Pre-mirrored terraform providers
 
 `ulfiac/infra` and `ulfiac/aws-bootstrap` pin `hashicorp/aws`, `hashicorp/archive`,
