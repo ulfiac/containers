@@ -20,9 +20,6 @@ to a single image belongs in that image's own README instead.
 - Base image is `alpine`, pinned by digest, unless a container has a documented
   reason not to be (see [terragrunt-runner/README.md](terragrunt-runner/README.md)
   for the one exception, shared by its arm64 variant `terra-runner`).
-- Every image runs as a non-root user (`USER 1001:1001`, or `1000:1000` for
-  `utils`), created explicitly in the Dockerfile rather than relying on a base
-  image default.
 - Tool versions are pinned via build `ARG`s populated from a `.<tool>-version` file
   (e.g. `.terraform-version`). `.terraform-version` and `.terragrunt-version` are
   bumped by Renovate's built-in `terraform-version`/`terragrunt-version` managers;

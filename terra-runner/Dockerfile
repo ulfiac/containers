@@ -81,8 +81,3 @@ COPY cli-config.tfrc /etc/terraform/cli-config.tfrc
 RUN chmod -R a+rX /opt/terraform-providers-mirror /etc/terraform
 
 ENV TF_CLI_CONFIG_FILE=/etc/terraform/cli-config.tfrc
-
-RUN addgroup --gid 1001 terra-runner && \
-    adduser --disabled-password --gecos "" --uid 1001 --gid 1001 terra-runner
-
-USER 1001:1001
