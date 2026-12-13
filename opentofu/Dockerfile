@@ -13,7 +13,7 @@ RUN apk add --no-cache \
 
 # Install OpenTofu
 RUN set -eux; \
-    ARCH="amd64"; \
+    ARCH="arm64"; \
     ZIP="tofu_${OPENTOFU_VERSION}_linux_${ARCH}.zip"; \
     cd /tmp; \
     curl -fsSL \
