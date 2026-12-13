@@ -13,7 +13,7 @@ RUN apk add --no-cache \
 
 # Install Terraform
 RUN set -eux; \
-    ARCH="amd64"; \
+    ARCH="arm64"; \
     ZIP="terraform_${TERRAFORM_VERSION}_linux_${ARCH}.zip"; \
     cd /tmp; \
     curl -fsSL \
