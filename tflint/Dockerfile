@@ -15,7 +15,7 @@ RUN apk add --no-cache \
 
 # Install tflint
 RUN set -eux; \
-    ARCH="amd64"; \
+    ARCH="arm64"; \
     ZIP="tflint_linux_${ARCH}.zip"; \
     cd /tmp; \
     curl -fsSL \
