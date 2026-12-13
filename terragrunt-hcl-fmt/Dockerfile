@@ -12,7 +12,7 @@ RUN apk add --no-cache \
 
 # Install Terragrunt
 RUN set -eux; \
-    ARCH="amd64"; \
+    ARCH="arm64"; \
     BINARY="terragrunt_linux_${ARCH}"; \
     cd /tmp; \
     curl -fsSL \
