@@ -21,7 +21,7 @@ permissions:
 jobs:
   build-image:
     name: ${{ github.event_name == 'pull_request' && 'build image as a PR check' || 'build image and push' }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     permissions:
       contents: read      # checkout
       packages: write     # push image to GHCR
@@ -40,7 +40,7 @@ jobs:
             TFLINT_VERSION=${{ steps.version.outputs.value }}
           context: tflint
           load: true
-          platforms: linux/amd64
+          platforms: linux/arm64
           push: false
           tags: |
             ghcr.io/ulfiac/tflint:${{ steps.version.outputs.value }}
@@ -68,7 +68,7 @@ jobs:
           build-args: |
             TFLINT_VERSION=${{ steps.version.outputs.value }}
           context: tflint
-          platforms: linux/amd64
+          platforms: linux/arm64
           provenance: false
           push: true
           sbom: false
