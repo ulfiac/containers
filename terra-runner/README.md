@@ -1,12 +1,12 @@
 # terra-runner
 
-Bundles `terraform`, `terragrunt`, and the AWS CLI (plus `git`, `jq`) for the
-CodeBuild-based EKS runner. Integration into that runner is deferred to a separate
-PR; this PR adds the arm64-only image and its build and publishing workflow.
+Bundles `terraform`, `terragrunt`, and the AWS CLI (plus `git`, `jq`) for Terraform
+and Terragrunt jobs in `ulfiac/infra` and `ulfiac/aws-bootstrap`. It is used as a
+GitHub Actions job container, including by `infra`'s CodeBuild-based EKS runner, and
+is built for `linux/arm64` only.
 
-Several sections below explain design decisions for running the image as a GitHub
-Actions job container (`jobs.<job_id>.container`). They describe how the image is
-designed to be consumed, not a completed integration into a consuming workflow.
+The sections below explain design decisions for running the image as a GitHub Actions
+job container (`jobs.<job_id>.container`), as used by those workflows.
 
 ## arm64 only
 
