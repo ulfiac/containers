@@ -6,10 +6,10 @@ docker://...` actions.
 
 ## Images
 - [opentofu](opentofu) — pinned OpenTofu CLI
-- [terra-runner](terra-runner) — arm64-only variant of `terragrunt-runner`
+- [terra-runner](terra-runner) — Terraform, Terragrunt, and AWS CLI job container
+  for `ulfiac/infra` (linux/arm64 only)
 - [terraform-fmt](terraform-fmt) — pinned Terraform CLI, entrypoint `terraform fmt`
 - [terragrunt-hcl-fmt](terragrunt-hcl-fmt) — pinned Terragrunt CLI, entrypoint `terragrunt hcl fmt`
-- [terragrunt-runner](terragrunt-runner) — Terraform + Terragrunt job container for `ulfiac/infra`
 - [tflint](tflint) — pinned tflint CLI with plugins pre-installed
 - [utils](utils) — general-purpose scanning/utility image (nmap, gnupg)
 
@@ -18,8 +18,7 @@ This section covers decisions that span every image in this repo. Anything speci
 to a single image belongs in that image's own README instead.
 
 - Base image is `alpine`, pinned by digest, unless a container has a documented
-  reason not to be (see [terragrunt-runner/README.md](terragrunt-runner/README.md)
-  for the one exception, shared by its arm64 variant `terra-runner`).
+  reason not to be (see [terra-runner/README.md](terra-runner/README.md)).
 - Tool versions are pinned via build `ARG`s populated from a `.<tool>-version` file
   (e.g. `.terraform-version`). `.terraform-version` and `.terragrunt-version` are
   bumped by Renovate's built-in `terraform-version`/`terragrunt-version` managers;
