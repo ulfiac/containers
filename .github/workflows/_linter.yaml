@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   reusable-linter:
-    uses: ulfiac/commons/.github/workflows/reusable_linter.yaml@bcbb57df60c36ad714f28f3b2042023e79db6e9d # v1.0.84
+    uses: ulfiac/commons/.github/workflows/reusable_linter.yaml@988b13b43b2eb9c1b8595fd1940828cf9f235aaa # v1.0.85
     with:
       terragrunt-hcl-fmt: false
       tflint: false
