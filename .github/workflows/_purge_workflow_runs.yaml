@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   purge-workflow-runs:
-    uses: ulfiac/commons/.github/workflows/reusable_purge_workflow_runs.yaml@6e2a0c5669865ca60e949406ad1fb290682d0ca4 # v1.0.87
+    uses: ulfiac/commons/.github/workflows/reusable_purge_workflow_runs.yaml@791efe126536a8a526b32275864e79dbe6115cf3 # v1.0.88

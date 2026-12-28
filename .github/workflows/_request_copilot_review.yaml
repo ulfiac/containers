@@ -16,6 +16,6 @@ permissions: {}
 
 jobs:
   reusable-request-copilot-review:
-    uses: ulfiac/commons/.github/workflows/reusable_request_copilot_review.yaml@6e2a0c5669865ca60e949406ad1fb290682d0ca4 # v1.0.87
+    uses: ulfiac/commons/.github/workflows/reusable_request_copilot_review.yaml@791efe126536a8a526b32275864e79dbe6115cf3 # v1.0.88
     secrets:
       PAT_REQUEST_COPILOT_REVIEW: ${{ secrets.PAT_REQUEST_COPILOT_REVIEW }}
